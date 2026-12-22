@@ -161,3 +161,14 @@ It explores how TensorPass AI Connect can be used to bring AI-powered support ex
 ---
 
 Built by **Michael Faith Sunday**.
+
+## Screenshots
+
+### SupportDesk AI — Connected Interface
+![SupportDesk AI connected interface](screenshots/home-connected.webp)
+
+### Password Reset Support
+![Password reset guidance](screenshots/password-reset.webp)
+
+### Payment Support
+![Payment support guidance](screenshots/payment-support.webp)
