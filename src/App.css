@@ -1,0 +1,137 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.support-card {
+  width: 100%;
+  max-width: 480px;
+  height: 650px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 22px;
+  background: #123b35;
+  color: white;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #e4b65c;
+  color: #123b35;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.header h1 {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.header p {
+  font-size: 12px;
+  color: #d1e4df;
+}
+
+.status {
+  margin-left: auto;
+  font-size: 11px;
+  color: #b9f6ca;
+}
+
+.chat-area {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.message {
+  max-width: 85%;
+  padding: 12px 15px;
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.assistant {
+  align-self: flex-start;
+  background: #f1f5f9;
+}
+
+.user {
+  align-self: flex-end;
+  background: #123b35;
+  color: white;
+}
+
+.message-form {
+  display: flex;
+  gap: 10px;
+  padding: 16px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.message-form input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  padding: 12px;
+  outline: none;
+}
+
+.message-form input:focus {
+  border-color: #123b35;
+}
+
+.message-form button {
+  border: none;
+  background: #123b35;
+  color: white;
+  padding: 0 20px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.message-form button:hover {
+  background: #20584e;
+}
+
+footer {
+  text-align: center;
+  padding: 12px;
+  color: #94a3b8;
+  font-size: 11px;
+}
