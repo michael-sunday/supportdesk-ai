@@ -5,7 +5,9 @@ import { AiConnectProvider } from "@tensorpass/aiconnect-react";
 import "@tensorpass/aiconnect-react/styles.css";
 import App from "./App";
 
-const client = new AiConnect();
+const client = new AiConnect({
+  siteKey: import.meta.env.VITE_TENSORPASS_SITE_KEY,
+});
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
